@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link href="Dashboard.css" rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <h1>Student performance Dashbaord <img src="school_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg"></h1>
+    <h2>Analyze student result and track performance</h2>
+    <h2>Add student</h2>
+    <input placeholder="enter student" name id="student-name">
+    <input placeholder="enter student score" id="student-score">
+    <button class="run-result" onclick="displayScore()">Add result</button>
+    <button class="delete-result" onclick="deleteResult()">Delete result</button>
+  </header>
+  <main>
+    <div class="student-and-icon">
+      <img src="groups_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg">
+      <h1>All student</h1>
+    </div>
+    <div class="name-score-bonus">
+      <h1>Name</h1>
+      <h1>Original score</h1>
+      <h1>Bonus Score</h1>
+    </div>
+    <div class="student">
+
+    </div>
+  </main>
+
+  <section class="one">
+    <div class="first-container">
+      <h1 class="passed-student">Passed students</h1>
+      <div class="holding">
+        <div class="icon-name-score">
+          <div class="icon-name">
+            <img src=>
+            <h1></h1>
+          </div>
+          <h2></h2>
+        </div>
+        <div class="icon-name-score">
+          <div class="icon-name">
+            <img src>
+            <h1></h1>
+          </div>
+          <h2></h2>
+        </div>
+        <div class="icon-name-score">
+          <div class="icon-name">
+            <img>
+            <h1></h1>
+          </div>
+          <h2></h2>
+        </div>
+        <div class="icon-name-score">
+          <div class="icon-name">
+            <img>
+            <h1></h1>
+          </div>
+          <h2></h2>
+        </div>
+      </div>
+      <h1 class="total-passed">Total passed : 0</h1>
+    </div>
+    <div class="second-container">
+      <h1 class="failed-student">failed students</h1>
+      <div class="holding-failed">
+         <div class="icon-name-score">
+           <div class="icon-name">
+             <img src>
+             <h1></h1>
+           </div>
+           <h2></h2>
+        
+          </div>
+      </div>
+      <h1 class="total-failed">Total failed : 0</h1>
+    </div>
+
+    </div>
+  </section>
+
+  <section class="third">
+    <div class="student-score-total">
+      <img src="groups_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg">
+      <div class="student-n-score">
+        <h1>Total students</h1>
+        <h2 class="total-student">0</h2>
+      </div>
+    </div>
+    <div class="student-score-total">
+      <img src="done_outline_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg">
+      <div class="student-n-score">
+        <h1 class>Total passed</h1>
+        <h2 class="last-totalP">0</h2>
+      </div>
+    </div>
+    <div class="student-score-total">
+      <img src="close_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24 (1).svg">
+      <div class="student-n-score">
+        <h1 class=>Total failed</h1>
+        <h2 class="last-totalF">0</h2>
+      </div>
+    </div>
+
+  </section>
+
+  <script src="Dashboard.js"></script>
+</body>
+
+</html>

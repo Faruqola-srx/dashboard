@@ -1,0 +1,248 @@
+body {
+  margin :0;
+  padding: 0;
+  width: 100vw;
+  background-color: #F9FAFB;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #2563EB;
+  color: #FFFFFF;
+
+}
+
+header h1 {
+  font-size: 20px;
+  line-height: 0.7rem;
+  min-width: 350px;
+}
+
+header h2 {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+input {
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+
+header button {
+  background-color:#0b49ce ;
+  opacity: 0.9;
+  padding: 8px 20px 8px 20px;
+  color:white;
+  border:2px solid  ;
+  border-radius: 5px;
+  font-size: 10px;
+  display: flex;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+main {
+  width: 100%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-top: 20px;
+}
+
+.student-and-icon {
+  display: flex;
+  gap: 10px;
+  margin-left: 30px;
+}
+
+.student-and-icon h1 {
+  font-size: 20px;
+  color:#2563EB;
+  
+}
+
+.name-score-bonus {
+  display: flex;
+  justify-content: space-between;
+  width: 98%;
+  background-color: #F3F4F6;
+  padding: 10px;
+  border-radius: 6px;
+
+}
+
+.name-score-bonus h1 {
+  font-size: 20px;
+  margin-left: 20px;
+  margin-right: 20px;
+  
+}
+
+.student {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+
+.student h1,p {
+  font-size: 10px;
+
+}
+
+.student .first-student,.second-student,.third-student ,.fourth-student,.fifth-student{
+  background-color: #F3F4F6;
+  width: 150px;
+  height: 100px;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.student img {
+  background-color: white;
+  border-radius: 6px;
+}
+
+.one {
+  display: flex;
+  gap: 10px;
+  height: 300px;
+  width: 100%;
+  
+}
+
+  .icon-name-score {
+  display: flex;
+  justify-content: space-between;
+}
+
+  .icon-name {
+  display: flex;
+  gap: 15px;
+  margin-left: 10px;
+}
+
+.first-container {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-top: 20px;
+  width:100%;
+  border-radius: 6px;
+  position: relative;
+}
+.second-container {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-top: 20px;
+  width: 100%;
+  border-radius: 6px;
+  position: relative;
+
+}
+
+.first-container h2 {
+  color: green;
+}
+
+.second-container  h2 {
+  color: red;
+}
+
+.one h1,h2 {
+  font-size: 12px;
+}
+.one .total-failed,.total-passed {
+  position: absolute;
+  bottom: 0;
+  margin-left: 2rem;
+}
+
+.total-failed {
+  color: red;
+}
+
+.total-passed {
+  color: green;
+}
+
+.one h2 {
+  margin-right: 2rem;
+}
+.one .failed-student,.passed-student {
+  margin-left: 2rem;
+  
+}
+
+.one .failed-student {
+  color: red;
+}
+
+.one .passed-student {
+  color: green;
+}
+
+.one img {
+  margin-left: 2rem;
+  background-color: white;
+  border-radius: 6px;
+  margin-top: 5px;
+}
+
+.third {
+  display: flex;
+  justify-content: space-between;
+
+}
+
+.student-score-total {
+  display: flex;
+  gap: 10px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  margin-right: 10px;
+  margin-left: 10px;
+}
+
+.student-score-total img{
+  width: 45px;
+}
+
+.student-score-total h1{
+  font-size: 10px;
+}
+
+.student-score-total h2{
+  font-size: 25px;
+}
+
+@media  (max-width:620px) {
+  .one {
+    width: 100%;
+    flex-direction: column;
+    height: 500px;
+    
+  }
+
+  .first-container,.second-container {
+    width:100% ;
+    height:100%
+  }
+
+  header {
+    width: 100%;
+  }
+
+  header h1 {
+  font-size: 15px;
+  line-height: 0.7rem;
+  text-align: center;
+  
+}
+
+.name-score-bonus h1 {
+  font-size: 15px;
+}
+
+}
