@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+
+
+    const gameScore = [40, 35, 56, 98, 100, 99, 43, 21, 34, 50];
+    const newlistGamescore = [];
+    for (let i = 0; i < gameScore.length; i++) {
+      const newGamescore = gameScore[i] + 10;
+      if (newGamescore > 55)
+        newlistGamescore.push(newGamescore);
+
+    }
+    console.log(newlistGamescore);
+
+
+    const result = [{
+      name: 'faruq',
+      score: 100
+    },
+    {
+      name:'Bolu',
+      score: 80
+    },
+    {
+      name: 'Ogunsola',
+      score: 50
+    },
+    {
+      name:'fathai',
+      score:40
+    },
+    {
+      name:'damola',
+      score:35
+    }];
+
+    const failResult=[];
+    const passResult=[];
+    for(let i = 0; i < result.length; i++) {
+      const finalResult=result[i];
+      const duplicate=result[i].score
+
+      if (duplicate < 50) 
+        failResult.push(finalResult);
+      if (duplicate >= 50) 
+        passResult.push(finalResult);
+    }
+    console.log(failResult);
+    console.log(passResult)
+
+  </script>
+</body>
+
+</html>

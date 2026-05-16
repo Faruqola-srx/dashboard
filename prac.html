@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <h1>project score tracker battle(first to get to 5).Game of luck </h1>
+
+  <button class="action" onclick="Game()">Attack</button>
+  <p class="result"></p>
+  <h1 class="computer">computer score</h1>
+  <h1 class="user">user score</h1>
+  <button onclick="reset()">reset score</button>
+  <script>
+    let result = '';
+    const resultMessage = document.querySelector('.result')
+    let score = JSON.parse(localStorage.getItem('score'));
+
+    let computer = document.querySelector('.computer');
+    let user = document.querySelector('.user');
+
+    JSON.parse(localStorage.getItem('score'));
+    
+    
+
+    function Game() {
+      computerMove = Math.floor(Math.random() * 10);
+      userMove = Math.floor(Math.random() * 10);
+      if (computerMove > userMove) {
+        result = 'computer wins';
+        resultMessage.textContent = `you picked ${userMove},computer picks ${computerMove},${result}`
+
+      }
+      else {
+        result = 'you win';
+        resultMessage.textContent = `you picked ${userMove},computer picks ${computerMove},${result}`
+
+        if (score.computerScore === 5) {
+          alert('computer wins,game ends,play another round');
+
+        } else if (score.userScore === 5) {
+          alert('you win ,game ends,play another rounds')
+        }
+      }
+      if (result === 'computer wins') {
+        score.computerScore++;
+        computer.textContent = `computer score :${score.computerScore}`
+      } else if (result === 'you win') {
+        score.userScore++;
+        user.textContent = ` userscore :${score.userScore}`
+      }
+
+      localStorage.setItem('score',JSON.stringify(score))
+      
+    }
+
+    function reset() {
+      score.computerScore = 0;
+      computer.textContent = `computer score :${score.computerScore}`;
+
+      score.userScore = 0;
+      user.textContent = `user score :${score.userScore}`
+    }
+    
+
+    
+
+
+
+
+
+  </script>
+</body>
+
+</html>
