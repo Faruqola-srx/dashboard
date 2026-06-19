@@ -36,7 +36,7 @@ function getEachValue() {
       <h1>${looped.name}</h1>
       <p>Original score:${looped.score}</p>
       <p>After bonus:${looped.score + 10} </p>
-
+      <button class="delete-result" onclick="deleteResult(${index})">delete result</button>
     </div>`
     accumulator += htmlNameScore;
     student.innerHTML = accumulator;
@@ -152,14 +152,8 @@ function getEachValue() {
 
 } 
 
-const deleteResultBtn=document.querySelector('.delete-result');
 
-function deleteResult() {
-  for(let i = 0; i < emptyBox.length; i++) {
-
-    console.log(emptyBox.splice(0,1))
-    
-  }
-  }
-
-
+function deleteResult(index) {
+   emptyBox.splice(index,1);
+    getEachValue();
+}
